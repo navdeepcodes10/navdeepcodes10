@@ -2,7 +2,7 @@
 
 **Software Engineer • Mobile Architect • Open Source Builder**  
 Building high-performance mobile systems and resilient security infrastructure for autonomous AI agents.  
-Creator of **[Raid Zone](https://navdeepcodes10.github.io/raidzone/)** & **[ToolGuard](https://github.com/navdeepcodes10/toolguard)**.
+Creator of **[ToolGuard](https://github.com/navdeepcodes10/toolguard)**.
 
 ```text
 Focus: Flutter • Dart • TypeScript • Systems Security • PostgreSQL (Supabase) • AI Agent Tooling
@@ -22,13 +22,6 @@ The security firewall and permission proxy for AI coding assistants (Claude Code
   * Cloud Instance Metadata Service SSRF protection (`169.254.169.254` / `fd00:ec2::254`).
   * Workspace boundary sandboxing resolving symlink escapes in filesystem order (CWE-59 / CWE-367 hardened).
   * Fully automated GitHub Actions CI & release pipeline.
-
-#### 🏆 **[Raid Zone](https://navdeepcodes10.github.io/raidzone/)** • *Production Mobile Platform*
-A real-time tournament discovery engine solving fragmented WhatsApp circulars for thousands of Kabaddi athletes and organisers across India.
-
-* **Client:** Flutter, Riverpod, GoRouter, Custom Athletic Haptics
-* **Backend:** Supabase, PostgreSQL, Row-Level Security, Edge API
-* **Capabilities:** GPS ground geofencing, verified prize pools, YouTube live match aggregation, chunk-streamed in-app OTA distribution
 
 ---
 
@@ -61,5 +54,3 @@ Open to technical collaborations, open-source initiatives, mobile systems archit
 
 * **GitHub:** [@navdeepcodes10](https://github.com/navdeepcodes10)
 * **Email:** [navdeep19619@gmail.com](mailto:navdeep19619@gmail.com)
-* **Flagship Platform:** [Raid Zone Official](https://navdeepcodes10.github.io/raidzone/)
-* **Instagram:** [@raidzonekabaddi](https://instagram.com/raidzonekabaddi)
