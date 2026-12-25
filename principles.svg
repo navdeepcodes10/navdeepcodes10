@@ -1,0 +1,53 @@
+<svg width="1200" height="272" viewBox="0 0 1200 272" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How I Build — 4 engineering principles">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1200" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1E23"/>
+      <stop offset="100%" stop-color="#0A181C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 2x2 crisp editorial grid (12px gap) -->
+  <!-- Card 01 -->
+  <g transform="translate(0, 0)">
+    <rect width="592" height="128" rx="14" fill="url(#pBg)"/>
+    <rect x="0.75" y="0.75" width="590.5" height="126.5" rx="13.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#F4C443" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">01</text>
+    <line x1="56" y1="33.5" x2="92" y2="33.5" stroke="#F4C443" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="28" y="68" fill="#FFFFFF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.3">Mobile-First &amp; Fast</text>
+    <text x="28" y="94" fill="#B6C9CF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500">Native Android (Kotlin + Jetpack Compose) &amp; Flutter/Dart.</text>
+    <text x="28" y="112" fill="#8EA6AE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500">Smooth transitions and clean layouts readable in bright sunlight.</text>
+  </g>
+
+  <!-- Card 02 -->
+  <g transform="translate(608, 0)">
+    <rect width="592" height="128" rx="14" fill="url(#pBg)"/>
+    <rect x="0.75" y="0.75" width="590.5" height="126.5" rx="13.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#8CD3D8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">02</text>
+    <line x1="56" y1="33.5" x2="92" y2="33.5" stroke="#8CD3D8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="28" y="68" fill="#FFFFFF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.3">Database-Enforced Security</text>
+    <text x="28" y="94" fill="#B6C9CF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500">Strict PostgreSQL RLS, triggers, and server-side validation.</text>
+    <text x="28" y="112" fill="#8EA6AE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500">Keyed hashing and least-privilege rules — never trusting the client.</text>
+  </g>
+
+  <!-- Card 03 -->
+  <g transform="translate(0, 144)">
+    <rect width="592" height="128" rx="14" fill="url(#pBg)"/>
+    <rect x="0.75" y="0.75" width="590.5" height="126.5" rx="13.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#8CD3D8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">03</text>
+    <line x1="56" y1="33.5" x2="92" y2="33.5" stroke="#8CD3D8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="28" y="68" fill="#FFFFFF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.3">Built for Real Networks</text>
+    <text x="28" y="94" fill="#B6C9CF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500">Local-first caching and smart offline state fallbacks.</text>
+    <text x="28" y="112" fill="#8EA6AE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500">Stays fast and usable even on patchy village-ground mobile data.</text>
+  </g>
+
+  <!-- Card 04 -->
+  <g transform="translate(608, 144)">
+    <rect width="592" height="128" rx="14" fill="url(#pBg)"/>
+    <rect x="0.75" y="0.75" width="590.5" height="126.5" rx="13.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="28" y="38" fill="#F4C443" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">04</text>
+    <line x1="56" y1="33.5" x2="92" y2="33.5" stroke="#F4C443" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="28" y="68" fill="#FFFFFF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.3">Natural Local-Language UX</text>
+    <text x="28" y="94" fill="#B6C9CF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500">Bilingual English &amp; हिंदी designed for everyday readers.</text>
+    <text x="28" y="112" fill="#8EA6AE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="500">Real spoken phrasing — zero stiff textbook translations.</text>
+  </g>
+</svg>

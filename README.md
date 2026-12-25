@@ -11,7 +11,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.instagram.com/raidzonekabaddi/"><strong>@raidzonekabaddi</strong></a>
   &nbsp;·&nbsp;
-  <a href="mailto:navdeep19619@gmail.com"><strong>navdeep19619@gmail.com</strong></a>
+  <a href="mailto:raidzonekabaddi@gmail.com"><strong>raidzonekabaddi@gmail.com</strong></a>
 </p>
 
 <p align="center">
@@ -34,10 +34,9 @@
 
 ### How I Build
 
-- **Mobile-first & fast:** Native Android with **Kotlin + Jetpack Compose** (and **Flutter/Dart**), smooth animations, clean layouts readable outdoors in sunlight.
-- **Database-enforced security:** Strict PostgreSQL **Row-Level Security (RLS)**, server-side triggers, keyed HMAC hashing, and edge validation — never trusting the client blindly.
-- **Built for real networks:** Local-first caching, lightweight media pipelines, and graceful offline fallbacks for low-signal areas.
-- **Natural local-language UX:** Bilingual (**English / हिंदी**) interfaces written in everyday language instead of stiff word-for-word translations.
+<p align="center">
+  <img src="./principles.svg" alt="How I Build — Mobile-First & Fast, Database-Enforced Security, Built for Real Networks, Natural Local-Language UX" width="100%" />
+</p>
 
 <p align="center">
   <img src="./divider.svg" alt="" width="100%" />
@@ -45,12 +44,9 @@
 
 ### Stack
 
-```text
-Mobile         │  Kotlin · Jetpack Compose · Flutter · Dart
-Backend & DB   │  PostgreSQL · Supabase (RLS, Edge Functions) · REST APIs
-Web & Tooling  │  TypeScript · JavaScript · HTML/CSS · Deno · Bash/Zsh
-Infra & Ship   │  Git · GitHub Actions CI/CD · Android SDK · Linux · Docker
-```
+<p align="center">
+  <img src="./stack.svg" alt="Tech Stack — Kotlin, Jetpack Compose, Flutter, Dart, PostgreSQL, Supabase RLS, Edge Functions, REST APIs, TypeScript, JavaScript, HTML/CSS, Deno, Bash/Zsh, Git, GitHub Actions, Android SDK, Linux, Docker" width="100%" />
+</p>
 
 <p align="center">
   <img src="./divider.svg" alt="" width="100%" />
@@ -58,8 +54,14 @@ Infra & Ship   │  Git · GitHub Actions CI/CD · Android SDK · Linux · Docke
 
 ### Let's Talk
 
-Always open to interesting mobile products, Android/backend architecture chats, and sharp collaborations.
+<a href="mailto:raidzonekabaddi@gmail.com">
+  <img src="./connect.svg" alt="Contact Navdeep at raidzonekabaddi@gmail.com or @raidzonekabaddi on Instagram" width="100%" />
+</a>
 
-- **Email:** [navdeep19619@gmail.com](mailto:navdeep19619@gmail.com)
-- **GitHub:** [@navdeepcodes10](https://github.com/navdeepcodes10)
-- **RaidZone updates:** [@raidzonekabaddi](https://www.instagram.com/raidzonekabaddi/)
+<p align="center">
+  <a href="mailto:raidzonekabaddi@gmail.com"><strong>raidzonekabaddi@gmail.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/raidzonekabaddi/"><strong>Instagram (@raidzonekabaddi)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://navdeepcodes10.github.io/raidzone-site/"><strong>RaidZone Site</strong></a>
+</p>
