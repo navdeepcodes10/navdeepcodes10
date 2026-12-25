@@ -1,56 +1,67 @@
-# Navdeep
+<p align="center">
+  <img src="./banner.svg" alt="Navdeep — Mobile Engineer, Android & Full-Stack Builder" width="100%" />
+</p>
 
-**Software Engineer • Mobile Architect • Open Source Builder**  
-Building high-performance mobile systems and resilient security infrastructure for autonomous AI agents.  
-Creator of **[ToolGuard](https://github.com/navdeepcodes10/toolguard)**.
+<p align="center">
+  Building fast, practical mobile apps and clean backend systems from India — focused on real-world users, zero bloat, and solid security.
+</p>
+
+<p align="center">
+  <a href="https://navdeepcodes10.github.io/raidzone-site/"><strong>RaidZone (Early Access)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/raidzonekabaddi/"><strong>@raidzonekabaddi</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:navdeep19619@gmail.com"><strong>navdeep19619@gmail.com</strong></a>
+</p>
+
+---
+
+### Currently Building
+
+<table>
+  <tr>
+    <td>
+      <h4 style="margin:0;">RaidZone &nbsp;<sup><code>EARLY ACCESS</code></sup></h4>
+      <p>
+        National-style Kabaddi tournament discovery app for players, coaches, and academies across India.<br />
+        Clean posters, event-wise weight categories, prizes, entry deadlines, rules in <strong>English &amp; हिंदी</strong>, one-tap Call, WhatsApp, and Google Maps directions — built offline-first for real match days.
+      </p>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://navdeepcodes10.github.io/raidzone-site/">Website</a> &nbsp;·&nbsp;
+        <a href="https://www.instagram.com/raidzonekabaddi/">Instagram (Test APK)</a>
+      </p>
+      <p><sub><em>Source code is private.</em></sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### How I Build
+
+- **Mobile-first & fast:** Native Android with **Kotlin + Jetpack Compose** (and **Flutter/Dart**), smooth animations, clean layouts readable outdoors in sunlight.
+- **Database-enforced security:** Strict PostgreSQL **Row-Level Security (RLS)**, server-side triggers, keyed HMAC hashing, and edge validation — never trusting the client blindly.
+- **Built for real networks:** Local-first caching, lightweight media pipelines, and graceful offline fallbacks for low-signal areas.
+- **Local-language UX:** Shipping thoughtful bilingual (**English / हिंदी**) interfaces without awkward literal translations.
+
+---
+
+### Stack
 
 ```text
-Focus: Flutter • Dart • TypeScript • Systems Security • PostgreSQL (Supabase) • AI Agent Tooling
+Mobile         │  Kotlin · Jetpack Compose · Flutter · Dart
+Backend & DB   │  PostgreSQL · Supabase (RLS, Edge Functions) · REST APIs
+Web & Tooling  │  TypeScript · JavaScript · HTML/CSS · Deno · Bash/Zsh
+Infra & Ship   │  Git · GitHub Actions CI/CD · Android SDK · Linux · Docker
 ```
 
 ---
 
-### 📦 Featured Projects
+### Let's Talk
 
-#### 🛡️ **[ToolGuard](https://github.com/navdeepcodes10/toolguard)** • *Open-Source AI Security Firewall*
-The security firewall and permission proxy for AI coding assistants (Claude Code, Cursor, Antigravity) and Model Context Protocol (MCP) servers.
+Always open to interesting mobile products, Android/backend architecture chats, and sharp collaborations.
 
-* **Stack:** TypeScript, Node.js CLI, AST Shell Decomposition, MCP Stdio Proxy
-* **Capabilities:** 
-  * Intercepts and hard-blocks destructive filesystem wipes (`rm -rf /`), raw disk formats, and unconfirmed DB drops.
-  * Real-time secret and API key exfiltration shield (OpenAI, AWS, GitHub tokens, `.env` leakage).
-  * Cloud Instance Metadata Service SSRF protection (`169.254.169.254` / `fd00:ec2::254`).
-  * Workspace boundary sandboxing resolving symlink escapes in filesystem order (CWE-59 / CWE-367 hardened).
-  * Fully automated GitHub Actions CI & release pipeline.
-
----
-
-### 🏛️ Engineering & Architecture
-
-My focus is on shipping resilient, high-framerate products with zero bloat and uncompromising security:
-
-* **AI Agent Security & Sandboxing:** Designing zero-latency policy engines, AST command decomposition, and MCP stdio proxies to safely harness autonomous coding agents.
-* **State & Concurrency:** Architecting declarative UI flows with Riverpod, ensuring strict separation of concerns, immutable state transitions, and 60–120 FPS render loops.
-* **Data Layer & Security:** Designing PostgreSQL schemas with strict Row-Level Security (RLS) policies, database triggers, and RPC functions — moving data validation to the database layer rather than relying on vulnerable client checks.
-* **Offline Resilience:** Building local-first caching strategies that keep data queryable and interfaces interactive under hostile 3G/rural connectivity conditions.
-* **Native Tooling:** Integrating low-level Android package verification, background streaming, and GPS geofencing with custom platform channels.
-
----
-
-### 🛠️ Core Capabilities
-
-```text
-Languages & Core    │  Dart, TypeScript, JavaScript, SQL, Bash/Zsh
-Mobile & Frontend   │  Flutter, Riverpod, GoRouter, HTML5/Tailwind CSS
-Backend & Security  │  PostgreSQL, Supabase (RLS), Node.js, MCP Architecture, REST APIs
-Systems & DevOps    │  Git, GitHub Actions CI/CD, Android SDK, Linux, Docker
-```
-
----
-
-### 📬 Contact & Collaboration
-
-Open to technical collaborations, open-source initiatives, mobile systems architecture, and high-impact product builds.
-
-* **GitHub:** [@navdeepcodes10](https://github.com/navdeepcodes10)
-* **Email:** [navdeep19619@gmail.com](mailto:navdeep19619@gmail.com)
+- **Email:** [navdeep19619@gmail.com](mailto:navdeep19619@gmail.com)
+- **GitHub:** [@navdeepcodes10](https://github.com/navdeepcodes10)
+- **RaidZone updates:** [@raidzonekabaddi](https://www.instagram.com/raidzonekabaddi/)
