@@ -1,15 +1,15 @@
-<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navdeep — Mobile Builder, Android &amp; Full-Stack Engineer">
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navdeep — Mobile Engineer, Android &amp; Full-Stack Builder">
   <defs>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.038" stroke-width="1"/>
     </pattern>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0C1B1F"/>
-      <stop offset="65%" stop-color="#10282E"/>
-      <stop offset="100%" stop-color="#0A1E22"/>
+      <stop offset="62%" stop-color="#10282E"/>
+      <stop offset="100%" stop-color="#091B1F"/>
     </linearGradient>
-    <radialGradient id="tealGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 60) rotate(135) scale(360 220)">
-      <stop offset="0%" stop-color="#0B6E76" stop-opacity="0.48"/>
+    <radialGradient id="tealGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1006 125) rotate(180) scale(340 200)">
+      <stop offset="0%" stop-color="#0B6E76" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#0B6E76" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -18,16 +18,50 @@
   <rect width="1200" height="250" rx="18" fill="url(#tealGlow)"/>
   <rect width="1200" height="250" rx="18" fill="url(#grid)"/>
 
-  <!-- Subtle architectural court lines on right -->
-  <g opacity="0.16" stroke="#FFFFFF" stroke-width="1.2">
-    <rect x="860" y="34" width="286" height="182" rx="8"/>
-    <line x1="1003" y1="34" x2="1003" y2="216"/>
-    <line x1="936" y1="34" x2="936" y2="216" stroke-dasharray="5 5"/>
-    <line x1="1070" y1="34" x2="1070" y2="216" stroke-dasharray="5 5"/>
-    <circle cx="1003" cy="125" r="24" stroke="#F4C443" stroke-width="1.5"/>
+  <!-- Authentic National-Style Men's Kabaddi Court (13m x 10m exact scale: 20px = 1m) -->
+  <!-- Court bounds: x=876..1136 (260px = 13m), y=25..225 (200px = 10m) -->
+  <g aria-label="National-style Kabaddi court 13m by 10m">
+    <!-- Subtle outer mat apron -->
+    <rect x="866" y="15" width="280" height="220" rx="6" fill="#08171B" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Main playing surface -->
+    <rect x="876" y="25" width="260" height="200" fill="#0E4249" fill-opacity="0.72"/>
+
+    <!-- Lobbies (1m = 20px each side, top & bottom) -->
+    <rect x="876" y="25" width="260" height="20" fill="#09292E" fill-opacity="0.82"/>
+    <rect x="876" y="205" width="260" height="20" fill="#09292E" fill-opacity="0.82"/>
+
+    <!-- Inner lobby boundaries (8m = 160px active width between lobbies) -->
+    <line x1="876" y1="45" x2="1136" y2="45" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.2"/>
+    <line x1="876" y1="205" x2="1136" y2="205" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.2"/>
+
+    <!-- Bonus lines (4.75m = 95px from mid line; 1m behind baulk line, drawn between lobbies) -->
+    <line x1="911" y1="45" x2="911" y2="205" stroke="#F4C443" stroke-opacity="0.92" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="1101" y1="45" x2="1101" y2="205" stroke="#F4C443" stroke-opacity="0.92" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+    <!-- Baulk lines (3.75m = 75px from mid line, drawn between lobbies) -->
+    <line x1="931" y1="45" x2="931" y2="205" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.6"/>
+    <line x1="1081" y1="45" x2="1081" y2="205" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.6"/>
+
+    <!-- Mid line (exact center x=1006, runs full 10m across lobbies) -->
+    <line x1="1006" y1="25" x2="1006" y2="225" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2"/>
+
+    <!-- Outer boundary (end lines & outer sidelines) -->
+    <rect x="876" y="25" width="260" height="200" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="1.8"/>
+
+    <!-- Clean tiny technical dimension label -->
+    <text x="1006" y="244" text-anchor="middle" fill="#8CD3D8" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2">13M × 10M · NATIONAL COURT</text>
+    <!-- Lobby micro-labels positioned cleanly off the mid line -->
+    <text x="941" y="38.5" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="1.2">LOBBY · 1M</text>
+    <text x="1071" y="218.5" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="1.2">LOBBY · 1M</text>
+    <!-- Accurate line labels aligned directly beside each line -->
+    <text x="940" y="125" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.8" font-weight="700" transform="rotate(-90 940 125)" letter-spacing="1.1">BAULK</text>
+    <text x="1072" y="125" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.8" font-weight="700" transform="rotate(90 1072 125)" letter-spacing="1.1">BAULK</text>
+    <text x="921" y="125" text-anchor="middle" fill="#F4C443" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.8" font-weight="700" transform="rotate(-90 921 125)" letter-spacing="1.1">BONUS</text>
+    <text x="1091" y="125" text-anchor="middle" fill="#F4C443" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.8" font-weight="700" transform="rotate(90 1091 125)" letter-spacing="1.1">BONUS</text>
   </g>
 
-  <!-- Crisp border -->
+  <!-- Crisp outer border -->
   <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="17.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
 
   <!-- Left editorial content -->
@@ -43,11 +77,5 @@
     <rect width="234" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
     <circle cx="17" cy="15" r="4" fill="#F4C443"/>
     <text x="30" y="19.5" fill="#E9F2F4" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2">Currently building RaidZone</text>
-  </g>
-
-  <!-- Clean right-side minimal monogram badge -->
-  <g transform="translate(948, 95)">
-    <rect width="110" height="60" rx="12" fill="#0B1E23" fill-opacity="0.88" stroke="#F4C443" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="55" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="1">&lt;N/&gt;</text>
   </g>
 </svg>
